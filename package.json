@@ -1,0 +1,24 @@
+{
+  "name": "llm-budget-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A budget for model calls that holds the top price of a call before the call is sent.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "ledger": "node src/cli.ts",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ai": "^7.1.23"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
